@@ -23,7 +23,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="160dp"
         android:layout_marginEnd="10dp"
-        android:text="Send"
+        android:text="Browse"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -35,8 +35,7 @@
         android:inputType="text"
         android:layout_marginStart="32dp"
         android:layout_marginEnd="32dp"
-        android:text="Enter URL"
-        android:textSize="14sp"
+        android:hint="Enter URL"
         app:layout_constraintBaseline_toBaselineOf="@+id/textView"
         app:layout_constraintEnd_toStartOf="@+id/button"
         app:layout_constraintStart_toEndOf="@+id/textView" />
@@ -56,10 +55,11 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:ems="10"
+        android:hint="Enter Mobile Number"
         android:layout_marginStart="32dp"
         android:layout_marginEnd="32dp"
         android:inputType="phone"
-        android:text="Enter Phone no."
+
         android:textSize="14sp"
         app:layout_constraintBaseline_toBaselineOf="@+id/textView2"
         app:layout_constraintEnd_toStartOf="@+id/button2"
