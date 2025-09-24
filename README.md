@@ -117,15 +117,6 @@ The LoginActivity then provides an option to navigate to the RegisterActivity.
 <img width="180" height="400" alt="Screenshot_20250923_224429" src="https://github.com/user-attachments/assets/c503af6c-f2b3-4aa3-8199-d366c8490425" />
 
 
-## How to Use
-
-1.  Clone or download the project.
-2.  Open the project in Android Studio.
-3.  Build and run the application on an Android device or emulator.
-4.  Interact with the buttons on the main screen:
-    *   Enter a URL in the EditText and click "Browse" (or similar button).
-    *   Enter a phone number and click "Call" (or similar button).
-    *   Click buttons for "Call Log," "Gallery," "Camera," "Alarm," and "Login" to observe the respective intent actions.
 
 ## Learning Outcomes
 
